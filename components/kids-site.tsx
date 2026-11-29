@@ -526,21 +526,13 @@ function LittleHumansPanel({ t }: { t: (key: string) => string }) {
       aria-labelledby="tab-little-humans"
       className="w-full flex flex-col items-center gap-3.5 sm:gap-4 kids-fade-up"
     >
-      <div className="flex flex-col items-center gap-1.5">
-        <h2 className="sr-only">{t("kidsEventTitle")}</h2>
-        <img
-          src="/images/little-humans-title.png?v=2"
-          alt=""
-          className="w-full max-w-[15rem] sm:max-w-[19rem] select-none"
-          draggable={false}
-        />
-        <span
-          className="inline-flex items-center rounded-full px-3.5 py-0.5 text-xs sm:text-sm font-semibold tracking-wide"
-          style={{ background: `${KIDS.pinkNote}38`, color: KIDS.magenta }}
-        >
-          {t("kidsEventAgeBadge")}
-        </span>
-      </div>
+      <h2 className="sr-only">{t("kidsEventTitle")}</h2>
+      <img
+        src="/images/little-humans-title.png?v=2"
+        alt=""
+        className="w-full max-w-[16rem] sm:max-w-[20rem] select-none"
+        draggable={false}
+      />
 
       <p
         className="w-full text-sm sm:text-base font-medium leading-relaxed px-5 sm:px-7 py-4 sm:py-5 rounded-2xl sm:rounded-3xl text-center"
@@ -575,32 +567,13 @@ function LittleHumansYogaPanel({ t }: { t: (key: string) => string }) {
       aria-labelledby="tab-little-humans-yoga"
       className="w-full flex flex-col items-center gap-3.5 sm:gap-4 kids-fade-up"
     >
-      <div className="relative flex flex-col items-center justify-center py-5 px-8 sm:py-6 sm:px-11 max-w-full">
-        <div
-          className="kids-title-blob absolute inset-0 pointer-events-none"
-          aria-hidden
-          style={{
-            background:
-              "linear-gradient(125deg, #F6BC73 0%, #F88DA2 52%, #F96AB6 100%)",
-            opacity: 0.88,
-          }}
-        />
-        <h2
-          className="relative z-10 text-2xl sm:text-4xl font-semibold tracking-tight leading-tight text-balance"
-          style={{ color: KIDS.teal }}
-        >
-          {t("kidsLittleHumansYogaTitle")}
-        </h2>
-        <span
-          className="relative z-10 mt-1.5 inline-flex items-center rounded-full px-3.5 py-0.5 text-xs sm:text-sm font-semibold tracking-wide"
-          style={{
-            background: "rgba(251, 247, 240, 0.82)",
-            color: KIDS.teal,
-          }}
-        >
-          {t("kidsLittleHumansYogaAgeBadge")}
-        </span>
-      </div>
+      <h2 className="sr-only">{t("kidsLittleHumansYogaTitle")}</h2>
+      <img
+        src="/images/little-humans-yoga-title.png"
+        alt=""
+        className="w-full max-w-[16rem] sm:max-w-[20rem] select-none"
+        draggable={false}
+      />
 
       <p
         className="w-full text-sm sm:text-base font-medium leading-relaxed px-5 sm:px-7 py-4 sm:py-5 rounded-2xl sm:rounded-3xl text-center"
@@ -674,24 +647,12 @@ function KidsYogaPanel({ t }: { t: (key: string) => string }) {
                 "linear-gradient(to top, rgba(47,93,74,0.65) 0%, transparent 58%)",
             }}
           />
-          <div className="absolute bottom-3 left-0 right-0 px-4 flex flex-wrap items-center justify-center gap-2">
-            <h2
-              className="text-2xl sm:text-4xl font-semibold tracking-tight"
-              style={{ color: KIDS.cream }}
-            >
-              {t("kidsYogaTitle")}
-            </h2>
-            <span
-              className="inline-flex items-center rounded-full px-3 py-0.5 text-xs sm:text-sm font-semibold tracking-wide"
-              style={{
-                background: "rgba(251, 247, 240, 0.24)",
-                color: KIDS.cream,
-                backdropFilter: "blur(4px)",
-              }}
-            >
-              {t("kidsYogaAgeBadge")}
-            </span>
-          </div>
+          <h2
+            className="absolute bottom-3 left-0 right-0 px-4 text-2xl sm:text-4xl font-semibold tracking-tight"
+            style={{ color: KIDS.cream }}
+          >
+            {t("kidsYogaTitle")}
+          </h2>
         </div>
       </div>
 
