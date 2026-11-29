@@ -1257,14 +1257,34 @@ const translations: Translations = {
     it: "Musica e yoga per i più piccoli da Ginkgo Yoga.",
   },
   kidsTabLittleHumans: {
-    en: "Little Humans",
-    de: "Little Humans",
-    it: "Little Humans",
+    en: "Little Humans Singing",
+    de: "Little Humans Singing",
+    it: "Little Humans Singing",
+  },
+  kidsTabLittleHumansAge: {
+    en: "0–18 mo",
+    de: "0–18 Mon.",
+    it: "0–18 mesi",
+  },
+  kidsTabLittleHumansYoga: {
+    en: "Little Humans Yoga",
+    de: "Little Humans Yoga",
+    it: "Little Humans Yoga",
+  },
+  kidsTabLittleHumansYogaAge: {
+    en: "2–5 yrs",
+    de: "2–5 J.",
+    it: "2–5 anni",
   },
   kidsTabKidsYoga: {
     en: "Kids Yoga",
     de: "Kids Yoga",
     it: "Kids Yoga",
+  },
+  kidsTabKidsYogaAge: {
+    en: "4–7 yrs",
+    de: "4–7 J.",
+    it: "4–7 anni",
   },
   kidsTabAria: {
     en: "Choose a kids offering",
@@ -1274,9 +1294,14 @@ const translations: Translations = {
 
   // Little Humans Singing
   kidsEventTitle: {
-    en: "Little Humans Singing",
-    de: "Little Humans Singing",
-    it: "Little Humans Singing",
+    en: "Little Humans Singing (0–18 months)",
+    de: "Little Humans Singing (0–18 Monate)",
+    it: "Little Humans Singing (0–18 mesi)",
+  },
+  kidsEventAgeBadge: {
+    en: "0–18 months",
+    de: "0–18 Monate",
+    it: "0–18 mesi",
   },
   kidsEventBlurb: {
     en: "A playful music circle with songs in different languages for babies and their grown ups.",
@@ -1304,9 +1329,9 @@ const translations: Translations = {
     it: "In inglese | Su donazione",
   },
   kidsEventCarrier: {
-    en: "No space for strollers — please bring a baby carrier",
-    de: "Kein Platz für Kinderwagen — bitte eine Babytrage mitbringen",
-    it: "Niente spazio per il passeggino — porta un marsupio",
+    en: "Please bring a baby carrier",
+    de: "Bitte eine Babytrage mitbringen",
+    it: "Porta un marsupio",
   },
   kidsEventDropIn: {
     en: "No sign up needed, just show up!",
@@ -1314,11 +1339,68 @@ const translations: Translations = {
     it: "Niente iscrizione — venite e basta!",
   },
 
+  // Little Humans Yoga
+  kidsLittleHumansYogaTitle: {
+    en: "Little Humans Yoga",
+    de: "Little Humans Yoga",
+    it: "Little Humans Yoga",
+  },
+  kidsLittleHumansYogaAgeBadge: {
+    en: "2–5 years",
+    de: "2–5 Jahre",
+    it: "2–5 anni",
+  },
+  kidsLittleHumansYogaBlurb: {
+    en: "A gentle, playful yoga session for 2 to 5 year olds & their grown-ups.",
+    de: "Eine sanfte, spielerische Yoga-Stunde für Kinder von 2 bis 5 Jahren & ihre Erwachsenen.",
+    it: "Una sessione di yoga dolce e giocosa per bambini dai 2 ai 5 anni e i loro adulti.",
+  },
+  kidsLittleHumansYogaWhen: {
+    en: "Every Sunday",
+    de: "Jeden Sonntag",
+    it: "Ogni domenica",
+  },
+  kidsLittleHumansYogaTime: {
+    en: "15:15",
+    de: "15:15 Uhr",
+    it: "15:15",
+  },
+  kidsLittleHumansYogaUpdates: {
+    en: "Please check for updates before attending.",
+    de: "Bitte vor der Teilnahme nach aktuellen Updates schauen.",
+    it: "Controlla eventuali aggiornamenti prima di partecipare.",
+  },
+  kidsLittleHumansYogaBooking: {
+    en: "Booking required — get in touch to reserve your place!",
+    de: "Anmeldung erforderlich — melde dich bei uns, um deinen Platz zu reservieren!",
+    it: "Prenotazione obbligatoria — contattaci per riservare il tuo posto!",
+  },
+  kidsLittleHumansYogaStroller: {
+    en: "Important: No space for strollers (Kinderwagen) — please do not bring a stroller.",
+    de: "Wichtig: Kein Platz für Kinderwagen — bitte keinen Kinderwagen mitbringen.",
+    it: "Importante: non c’è spazio per i passeggini (Kinderwagen) — si prega di non portarlo.",
+  },
+  kidsLittleHumansYogaWhatsApp: {
+    en: "Book via WhatsApp",
+    de: "Über WhatsApp anmelden",
+    it: "Prenota su WhatsApp",
+  },
+  kidsLittleHumansYogaMailSubject: {
+    en: "Little Humans Yoga",
+    de: "Little Humans Yoga",
+    it: "Little Humans Yoga",
+  },
+
   // Kids Yoga
   kidsYogaTitle: {
     en: "Kids Yoga",
     de: "Kids Yoga",
     it: "Kids Yoga",
+  },
+  kidsYogaAgeBadge: {
+    en: "4–7 years",
+    de: "4–7 Jahre",
+    it: "4–7 anni",
   },
   kidsYogaBlurb: {
     en: "Ready to meet other children, play and do yoga together? This is your space to move, explore and discover: we’ll turn into animals and shapes, sing, dance, laugh, breathe and get creative together.",
@@ -1334,6 +1416,21 @@ const translations: Translations = {
     en: "Starting 2 February · every Tuesday 16:15–17:15",
     de: "Ab 2. Februar · jeden Dienstag 16:15–17:15",
     it: "Dal 2 febbraio · ogni martedì 16:15–17:15",
+  },
+  kidsYogaWhenDay: {
+    en: "Every Tuesday",
+    de: "Jeden Dienstag",
+    it: "Ogni martedì",
+  },
+  kidsYogaTime: {
+    en: "16:15–17:15",
+    de: "16:15–17:15 Uhr",
+    it: "16:15–17:15",
+  },
+  kidsYogaStart: {
+    en: "Starting 2 February",
+    de: "Ab 2. Februar",
+    it: "Dal 2 febbraio",
   },
   kidsYogaLang: {
     en: "Session in German / English",

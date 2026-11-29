@@ -9,7 +9,7 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   const { kids } = await searchParams
   if (kids === "1") {
     const description =
-      "Little Humans Singing and Kids Yoga at Ginkgo Yoga in Berlin."
+      "Little Humans Singing, Little Humans Yoga and Kids Yoga at Ginkgo Yoga in Berlin."
     return {
       title: "Ginkgo Kids",
       description,
