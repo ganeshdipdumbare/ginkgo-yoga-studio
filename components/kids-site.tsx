@@ -556,6 +556,8 @@ function LittleHumansPanel({ t }: { t: (key: string) => string }) {
 
 function LittleHumansYogaPanel({ t }: { t: (key: string) => string }) {
   const details: readonly OfferingDetailItem[] = [
+    { icon: Globe, text: t("kidsLittleHumansYogaLang") },
+    { icon: Heart, text: t("kidsLittleHumansYogaDonation") },
     { icon: CalendarCheck, text: t("kidsLittleHumansYogaBooking"), strong: true },
     { icon: Info, text: t("kidsLittleHumansYogaUpdates") },
   ]

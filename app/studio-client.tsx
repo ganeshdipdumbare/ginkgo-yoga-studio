@@ -1365,6 +1365,16 @@ const translations: Translations = {
     de: "15:15 Uhr",
     it: "15:15",
   },
+  kidsLittleHumansYogaLang: {
+    en: "Session in English",
+    de: "Stunde auf Englisch",
+    it: "Sessione in inglese",
+  },
+  kidsLittleHumansYogaDonation: {
+    en: "Donation-based",
+    de: "Auf Spendenbasis",
+    it: "Su donazione",
+  },
   kidsLittleHumansYogaUpdates: {
     en: "Please check for updates before attending.",
     de: "Bitte vor der Teilnahme nach aktuellen Updates schauen.",
