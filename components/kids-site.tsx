@@ -647,9 +647,9 @@ function KidsYogaTeacherLink({ t }: { t: (key: string) => string }) {
       aria-label={`${t("kidsYogaTeacherLabel")} — ${t("kidsYogaTeacherHint")}`}
     >
       <img
-        src="/images/benjamin.jpg"
+        src="/images/benjamin-kids.jpg"
         alt=""
-        className="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover flex-shrink-0 shadow-sm"
+        className="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover flex-shrink-0 aspect-square shadow-sm"
         style={{ objectPosition: "center 20%", border: `2px solid ${KIDS.mint}` }}
       />
       <span className="min-w-0 flex flex-col gap-0.5">
