@@ -545,6 +545,45 @@ const teamMembers: TeamMember[] = [
       },
     },
   },
+  // DE/IT translations pending for Benjamin — EN used as fallback for it
+  {
+    id: "benjamin",
+    image: "/images/benjamin.jpg",
+    gradient: "from-[#B69724] to-[#D4B95C]",
+    aura: "amber",
+    expertise: [
+      "Kids & Teens Yoga",
+      "Hatha Yoga",
+      "Yin & Fascia Yoga",
+      "Thai Kids Yoga",
+      "Mindfulness",
+      "Sound",
+    ],
+    email: "ginkgoyogaberlin@gmail.com",
+    languages: ["German", "English"],
+    translations: {
+      name: {
+        en: "Benjamin Olzem",
+        de: "Benjamin Olzem",
+        it: "Benjamin Olzem",
+      },
+      specialty: {
+        en: "Playful Yoga, Hatha & Yin",
+        de: "Playful Yoga, Hatha & Yin",
+        it: "Playful Yoga, Hatha & Yin",
+      },
+      bio: {
+        en: "As a child, I loved dancing, singing and playing in nature. The joy of movement, exploration and playfulness continues to accompany me in discovering my inner world and the world around me. In nature, I experience balance, clarity, connection, vitality and freedom. These qualities also shape my yoga practice, my love of movement and dance, and my mindfulness practice in the Plum Village tradition. Sound holds a special place in my life, my practice and my work with people.\n\nMy yoga journey began in 2015, and since 2017 I have been sharing yoga with children and young people in Kitas, schools and social projects. I have been working as an educator for over 25 years and have specialist training in inclusive education. Participation and inclusion are essential to me, and my goal is to make yoga, mindfulness and connection with nature accessible to everyone.",
+        de: "Als Kind liebte ich das Tanzen, Singen und Spielen in der Natur. Die Freude an Bewegung, Erkundung und Verspieltheit begleitet mich weiter beim Entdecken meiner inneren Welt und der Welt um mich herum. In der Natur erfahre ich Balance, Klarheit, Verbundenheit, Lebendigkeit und Freiheit. Diese Qualitäten prägen auch meine Yogapraxis, meine Liebe zu Bewegung und Tanz sowie meine Achtsamkeitspraxis in der Tradition von Plum Village. Klang nimmt einen besonderen Platz in meinem Leben, meiner Praxis und meiner Arbeit mit Menschen ein.\n\nMeine Yoga-Reise begann 2015, und seit 2017 teile ich Yoga mit Kindern und Jugendlichen in Kitas, Schulen und sozialen Projekten. Seit über 25 Jahren arbeite ich als Pädagoge und habe eine Fachausbildung in inklusiver Bildung. Teilhabe und Inklusion sind für mich wesentlich, und mein Ziel ist es, Yoga, Achtsamkeit und die Verbindung zur Natur für alle zugänglich zu machen.",
+        it: "As a child, I loved dancing, singing and playing in nature. The joy of movement, exploration and playfulness continues to accompany me in discovering my inner world and the world around me. In nature, I experience balance, clarity, connection, vitality and freedom. These qualities also shape my yoga practice, my love of movement and dance, and my mindfulness practice in the Plum Village tradition. Sound holds a special place in my life, my practice and my work with people.\n\nMy yoga journey began in 2015, and since 2017 I have been sharing yoga with children and young people in Kitas, schools and social projects. I have been working as an educator for over 25 years and have specialist training in inclusive education. Participation and inclusion are essential to me, and my goal is to make yoga, mindfulness and connection with nature accessible to everyone.",
+      },
+      philosophy: {
+        en: "“I’m not interested in how people move, but what moves them.” – Pina Bausch\n\nWith heart, humour and joy in practising together, I invite children to bring their curiosity, creativity and uniqueness, their feelings, needs, ideas and questions into our shared practice. For me, children’s yoga is about playing, discovering and exploring the world together with curiosity. It creates a space where we can move, laugh, listen, find stillness and grow together. A space where children can develop trust in themselves and their abilities, and discover their own sense of agency.\n\nI bring the same spirit to my yoga classes for adults, inviting them to approach their practice with playfulness and a beginner’s mind – to take time to listen, sense and feel, and to notice what is present. From this place of awareness and curiosity, we can embark on a journey towards a deeper sense of ourselves and a deeper experience of being. Less doing, less wanting, less having to. More being.",
+        de: "„Mich interessiert nicht, wie Menschen sich bewegen, sondern was sie bewegt.“ – Pina Bausch\n\nMit Herz, Humor und Freude am gemeinsamen Üben lade ich Kinder ein, ihre Neugier, Kreativität und Einzigartigkeit, ihre Gefühle, Bedürfnisse, Ideen und Fragen in unsere gemeinsame Praxis einzubringen. Kinderyoga bedeutet für mich, gemeinsam mit Neugier zu spielen, zu entdecken und die Welt zu erkunden. Es entsteht ein Raum, in dem wir uns bewegen, lachen, zuhören, Stille finden und gemeinsam wachsen können. Ein Raum, in dem Kinder Vertrauen in sich und ihre Fähigkeiten entwickeln und ihren eigenen Handlungsspielraum entdecken können.\n\nDenselben Geist bringe ich in meine Yogaklassen für Erwachsene ein und lade sie ein, ihrer Praxis mit Verspieltheit und dem Geist eines Anfängers zu begegnen – sich Zeit zu nehmen zum Zuhören, Spüren und Fühlen und wahrzunehmen, was gerade da ist. Von diesem Ort der Achtsamkeit und Neugier aus können wir uns auf eine Reise zu einem tieferen Gefühl für uns selbst und zu einer tieferen Erfahrung des Seins begeben. Weniger Tun, weniger Wollen, weniger Müssen. Mehr Sein.",
+        it: "“I’m not interested in how people move, but what moves them.” – Pina Bausch\n\nWith heart, humour and joy in practising together, I invite children to bring their curiosity, creativity and uniqueness, their feelings, needs, ideas and questions into our shared practice. For me, children’s yoga is about playing, discovering and exploring the world together with curiosity. It creates a space where we can move, laugh, listen, find stillness and grow together. A space where children can develop trust in themselves and their abilities, and discover their own sense of agency.\n\nI bring the same spirit to my yoga classes for adults, inviting them to approach their practice with playfulness and a beginner’s mind – to take time to listen, sense and feel, and to notice what is present. From this place of awareness and curiosity, we can embark on a journey towards a deeper sense of ourselves and a deeper experience of being. Less doing, less wanting, less having to. More being.",
+      },
+    },
+  },
   {
     id: "join-us-1",
     image: "/placeholder-user.jpg",
@@ -661,7 +700,8 @@ const events: Event[] = [
     id: "kaula-tantra-yoga-2026",
     icon: Flower2,
     gradient: "from-[#D4B95C] to-[#B69724]",
-    featured: true,
+    featured: false,
+    past: true,
     email: "ginkgoyogaberlin@gmail.com",
     translations: {
       title: {
@@ -1466,6 +1506,16 @@ const translations: Translations = {
     en: "Kids Yoga",
     de: "Kids Yoga",
     it: "Kids Yoga",
+  },
+  kidsYogaTeacherLabel: {
+    en: "Yoga with Benjamin",
+    de: "Yoga mit Benjamin",
+    it: "Yoga con Benjamin",
+  },
+  kidsYogaTeacherHint: {
+    en: "Teacher",
+    de: "Lehrer",
+    it: "Insegnante",
   },
 
   kidsAddressStudio: {
@@ -2364,6 +2414,26 @@ function InstructorsSection() {
     }
   }
 
+  useEffect(() => {
+    if (!isClient) return
+    const params = new URLSearchParams(window.location.search)
+    const memberId = params.get("member")
+    if (!memberId) return
+
+    const instructor = teamMembers.find((m) => m.id === memberId)
+    if (!instructor || instructor.id.startsWith("join-us")) return
+
+    const open = window.setTimeout(() => {
+      setSelectedInstructor(instructor)
+      document.getElementById("team")?.scrollIntoView({ behavior: "smooth", block: "start" })
+      const url = new URL(window.location.href)
+      url.searchParams.delete("member")
+      window.history.replaceState({}, "", url.toString())
+    }, 450)
+
+    return () => window.clearTimeout(open)
+  }, [isClient])
+
   if (!isClient) {
     return null
   }
@@ -2470,7 +2540,13 @@ function InstructorsSection() {
                 {/* Philosophy */}
                 <div>
                   <h4 className="text-lg font-light text-stone-700 mb-2">{t("teachingPhilosophy")}</h4>
-                  <p className="text-stone-600 leading-relaxed font-light italic">"{selectedInstructor.translations.philosophy[language]}"</p>
+                  <div className="text-stone-600 leading-relaxed font-light italic space-y-4">
+                    {selectedInstructor.translations.philosophy[language].split("\n\n").map((paragraph, index, parts) => (
+                      <p key={index}>
+                        {parts.length === 1 ? `"${paragraph}"` : paragraph}
+                      </p>
+                    ))}
+                  </div>
                 </div>
 
                 {/* Expertise */}
