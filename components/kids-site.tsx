@@ -17,6 +17,7 @@ import {
   Users,
   type LucideIcon,
 } from "lucide-react"
+import { useSiteMode } from "@/components/site-mode"
 
 const STUDIO_MAPS_URL = "https://maps.app.goo.gl/bnawkqrGpbJAu78Y8"
 const STUDIO_EMAIL = "ginkgoyogaberlin@gmail.com"
@@ -619,6 +620,53 @@ function StrollerNotice({ t }: { t: (key: string) => string }) {
   )
 }
 
+function KidsYogaTeacherLink({ t }: { t: (key: string) => string }) {
+  const { switchMode, flipping } = useSiteMode()
+
+  const openBenjaminProfile = useCallback(() => {
+    if (flipping) return
+    const url = new URL(window.location.href)
+    url.searchParams.delete("kids")
+    url.searchParams.set("member", "benjamin")
+    url.hash = "team"
+    window.history.replaceState({}, "", url.toString())
+    switchMode("yoga")
+  }, [flipping, switchMode])
+
+  return (
+    <button
+      type="button"
+      onClick={openBenjaminProfile}
+      disabled={flipping}
+      className="w-full flex items-center gap-3.5 sm:gap-4 rounded-2xl sm:rounded-3xl px-4 sm:px-5 py-3.5 sm:py-4 text-left transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+      style={{
+        background: `linear-gradient(135deg, ${KIDS.cream} 0%, ${KIDS.mintLight} 100%)`,
+        color: KIDS.leaf,
+        outlineColor: KIDS.leaf,
+      }}
+      aria-label={`${t("kidsYogaTeacherLabel")} — ${t("kidsYogaTeacherHint")}`}
+    >
+      <img
+        src="/images/benjamin.jpg"
+        alt=""
+        className="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover flex-shrink-0 shadow-sm"
+        style={{ objectPosition: "center 20%", border: `2px solid ${KIDS.mint}` }}
+      />
+      <span className="min-w-0 flex flex-col gap-0.5">
+        <span
+          className="text-[0.7rem] sm:text-xs font-bold tracking-[0.14em] uppercase"
+          style={{ color: KIDS.terracotta }}
+        >
+          {t("kidsYogaTeacherHint")}
+        </span>
+        <span className="text-base sm:text-lg font-semibold leading-snug tracking-tight">
+          {t("kidsYogaTeacherLabel")}
+        </span>
+      </span>
+    </button>
+  )
+}
+
 function KidsYogaPanel({ t }: { t: (key: string) => string }) {
   const details: readonly OfferingDetailItem[] = [
     { icon: Baby, text: t("kidsYogaAgeLine") },
@@ -664,6 +712,8 @@ function KidsYogaPanel({ t }: { t: (key: string) => string }) {
       >
         {t("kidsYogaBlurb")}
       </p>
+
+      <KidsYogaTeacherLink t={t} />
 
       <OfferingScheduleCard
         when={t("kidsYogaWhenDay")}
