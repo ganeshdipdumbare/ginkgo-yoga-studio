@@ -768,7 +768,8 @@ const events: Event[] = [
     id: "unfolding-the-year-2026",
     icon: Moon,
     gradient: "from-[#D4B95C] to-[#B69724]",
-    featured: true,
+    featured: false,
+    past: true,
     email: "ginkgoyogaberlin@gmail.com",
     translations: {
       title: {
@@ -825,75 +826,6 @@ const events: Event[] = [
         en: "Minimum: 5 participants",
         de: "Minimum: 5 Teilnehmende",
         it: "Minimo: 5 partecipanti",
-      },
-      location: {
-        en: "Ginkgo Yoga, Liebenwalder Straße 11, Berlin-Wedding",
-        de: "Ginkgo Yoga, Liebenwalder Straße 11, Berlin-Wedding",
-        it: "Ginkgo Yoga, Liebenwalder Straße 11, Berlin-Wedding",
-      },
-    },
-  },
-  {
-    id: "jahresrueckblick-yin-2026",
-    icon: Moon,
-    gradient: "from-[#D4B95C] to-[#B69724]",
-    featured: true,
-    email: "ginkgoyogaberlin@gmail.com",
-    translations: {
-      title: {
-        en: "Year in Review – 100 min Yin Yoga, Sound & Journaling",
-        de: "Jahresrückblick – 100 min Yin Yoga, Sound & Journaling",
-        it: "Bilancio dell’anno – 100 min Yin Yoga, Sound & Journaling",
-      },
-      subtitle: {
-        en: "Yin Yoga · Sound Bath · Journaling · in German",
-        de: "Yin Yoga · Sound Bath · Journaling · auf Deutsch",
-        it: "Yin Yoga · Sound Bath · Journaling · in tedesco",
-      },
-      shortDescription: {
-        en: "100 minutes to pause, reflect on the year behind you, and refill before the new year — with journaling, Yin Yoga and a sound bath.\n\nHeld in German.",
-        de: "100 Minuten für dich – zum Innehalten, Reflektieren und Auftanken: Journaling, Yin Yoga und ein wohltuendes Sound Bath.\n\nAuf Deutsch.",
-        it: "100 minuti per fermarti, riflettere sull’anno alle spalle e ricaricarti prima del nuovo anno — con journaling, Yin Yoga e un sound bath.\n\nIn tedesco.",
-      },
-      description: {
-        en: "The end of the year is drawing near, and this may be just the right moment to pause and consciously take time for yourself.\n\nA year full of experiences, changes and special moments lies behind us. Before we step into a new year with fresh energy, I invite you to look back together, reflect, and let go of what we no longer want to carry with us.\n\nYou’ll have a little break from everyday life with a journaling session to review the past year for yourself. Then we settle into a relaxing Yin Yoga practice where you can arrive, rest and enjoy the moment.\n\nWe close by traveling deep into the subconscious with a nourishing sound bath — a moment of ease before we enter the new year.\n\n100 minutes for you — to pause, reflect and refill.",
-        de: "Das Jahresende rückt näher und vielleicht ist jetzt genau der richtige Moment, um einmal innezuhalten und dir bewusst Zeit für dich zu nehmen.\n\nEin Jahr voller Erlebnisse, Veränderungen und besonderer Momente liegt hinter uns. Bevor wir voller Energie in ein neues Jahr starten, möchte ich gemeinsam mit dir zurückblicken, reflektieren und loslassen, was wir nicht mehr mitnehmen möchten.\n\nDich erwartet eine kleine Auszeit aus dem Alltag mit einer Journaling-Einheit, in der du das vergangene Jahr für dich Revue passieren lassen kannst. Anschließend tauchen wir in eine entspannende Yin-Yoga-Praxis ein, bei der du zur Ruhe kommen und den Moment genießen darfst.\n\nZum Abschluss reisen wir tief in unser Unterbewusstsein durch ein wohltuendes Sound Bath und schenken uns einen Moment der Entspannung bevor wir ins neue Jahr starten.\n\n100 Minuten für dich – zum Innehalten, Reflektieren und Auftanken.\n\nIch freue mich auf eine schöne gemeinsame Auszeit mit dir!",
-        it: "La fine dell’anno si avvicina, e forse è proprio il momento giusto per fermarsi e prendersi consapevolmente del tempo per sé.\n\nDietro di noi c’è un anno pieno di esperienze, cambiamenti e momenti speciali. Prima di entrare nel nuovo anno con energia fresca, ti invito a guardare indietro insieme, a riflettere e a lasciare andare ciò che non vogliamo più portare con noi.\n\nTi aspetta una piccola pausa dal quotidiano con una sessione di journaling per ripercorrere l’anno passato. Poi entriamo in una pratica rilassante di Yin Yoga in cui puoi arrivare, riposare e goderti il momento.\n\nChiudiamo viaggiando in profondità nel subconscio con un sound bath nutriente — un momento di leggerezza prima di entrare nel nuovo anno.\n\n100 minuti per te — per fermarti, riflettere e ricaricarti.",
-      },
-      level: {
-        en: "Open to everyone · Session in German",
-        de: "Offen für alle · Stunde auf Deutsch",
-        it: "Aperto a tuttə · Sessione in tedesco",
-      },
-      date: {
-        en: "Saturday, 27 December 2026",
-        de: "Samstag, 27. Dezember 2026",
-        it: "Sabato 27 dicembre 2026",
-      },
-      time: {
-        en: "18:30–20:20",
-        de: "18:30–20:20",
-        it: "18:30–20:20",
-      },
-      earlyBird: {
-        en: "",
-        de: "",
-        it: "",
-      },
-      regular: {
-        en: "",
-        de: "",
-        it: "",
-      },
-      usc: {
-        en: "",
-        de: "",
-        it: "",
-      },
-      spots: {
-        en: "Registration by email",
-        de: "Anmeldung per E-Mail",
-        it: "Iscrizione via e-mail",
       },
       location: {
         en: "Ginkgo Yoga, Liebenwalder Straße 11, Berlin-Wedding",
