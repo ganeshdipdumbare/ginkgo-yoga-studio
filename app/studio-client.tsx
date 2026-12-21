@@ -1382,6 +1382,11 @@ const translations: Translations = {
     de: "Keine Anmeldung nötig — einfach vorbeikommen!",
     it: "Niente iscrizione — venite e basta!",
   },
+  kidsEventWinter: {
+    en: "Back on Thursday, 21 January!",
+    de: "Wieder ab Donnerstag, 21. Januar!",
+    it: "Di nuovo da giovedì 21 gennaio!",
+  },
 
   // Little Humans Yoga
   kidsLittleHumansYogaTitle: {
@@ -1428,6 +1433,11 @@ const translations: Translations = {
     en: "Booking required — get in touch to reserve your place!",
     de: "Anmeldung erforderlich — melde dich bei uns, um deinen Platz zu reservieren!",
     it: "Prenotazione obbligatoria — contattaci per riservare il tuo posto!",
+  },
+  kidsLittleHumansYogaWinter: {
+    en: "Winter break: 4–23 January. Back on 24 January. Classes on 27 December and 3 January take place as usual. Please book your spot!",
+    de: "Winterferien: 4.–23. Januar. Wieder ab 24. Januar. Die Stunden am 27. Dezember und 3. Januar finden wie gewohnt statt. Bitte reserviere deinen Platz!",
+    it: "Pausa invernale: 4–23 gennaio. Di nuovo dal 24 gennaio. Le lezioni del 27 dicembre e del 3 gennaio si tengono come di consueto. Prenota il tuo posto!",
   },
   kidsLittleHumansYogaStroller: {
     en: "Important: No space for strollers (Kinderwagen) — please do not bring a stroller.",

@@ -352,7 +352,7 @@ export function KidsSite({ t }: KidsSiteProps) {
             href={STUDIO_MAPS_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full flex items-center gap-3 rounded-2xl px-5 py-3.5 text-left transition-opacity hover:opacity-85 border"
+            className="w-full flex items-center gap-3 rounded-[2rem] px-5 sm:px-6 py-3.5 text-left transition-opacity hover:opacity-85 border"
             style={{
               background: "rgba(255, 255, 255, 0.65)",
               borderColor: "rgba(47, 93, 74, 0.12)",
@@ -371,7 +371,7 @@ export function KidsSite({ t }: KidsSiteProps) {
                 href={LITTLE_HUMANS_WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full flex items-center justify-center gap-2 rounded-2xl px-5 py-3.5 text-sm font-semibold transition-transform hover:scale-[1.01] text-center"
+                className="w-full flex items-center justify-center gap-2 rounded-full px-5 py-3.5 text-sm font-semibold transition-transform hover:scale-[1.01] text-center"
                 style={{
                   background: KIDS.mint,
                   color: KIDS.teal,
@@ -384,7 +384,7 @@ export function KidsSite({ t }: KidsSiteProps) {
             <div className="w-full grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               <a
                 href={`mailto:${STUDIO_EMAIL}?subject=${encodeURIComponent(mailSubject)}`}
-                className="w-full flex items-center justify-center gap-2 rounded-2xl px-5 py-3.5 text-sm font-medium transition-transform hover:scale-[1.01] text-center"
+                className="w-full flex items-center justify-center gap-2 rounded-full px-5 py-3.5 text-sm font-medium transition-transform hover:scale-[1.01] text-center"
                 style={{
                   background: isKidsYoga
                     ? KIDS.orangeSoft
@@ -399,7 +399,7 @@ export function KidsSite({ t }: KidsSiteProps) {
               </a>
               <a
                 href={isKidsYoga ? "tel:+4915773625280" : "tel:+4915129693732"}
-                className="w-full flex flex-col items-center justify-center gap-0.5 rounded-2xl px-5 py-3 text-sm font-medium transition-transform hover:scale-[1.01] text-center"
+                className="w-full flex flex-col items-center justify-center gap-0.5 rounded-full px-5 py-3 text-sm font-medium transition-transform hover:scale-[1.01] text-center"
                 style={{
                   background: isKidsYoga
                     ? `${KIDS.yellow}99`
@@ -470,7 +470,7 @@ function OfferingScheduleCard({
 }) {
   return (
     <div
-      className="w-full rounded-2xl sm:rounded-3xl px-5 sm:px-7 py-5 sm:py-6 text-center"
+      className="w-full rounded-[2rem] sm:rounded-[2.25rem] px-6 sm:px-8 py-5 sm:py-6 text-center"
       style={{ background }}
     >
       <p
@@ -536,7 +536,7 @@ function LittleHumansPanel({ t }: { t: (key: string) => string }) {
       />
 
       <p
-        className="w-full text-sm sm:text-base font-medium leading-relaxed px-5 sm:px-7 py-4 sm:py-5 rounded-2xl sm:rounded-3xl text-center"
+        className="w-full text-sm sm:text-base font-medium leading-relaxed px-6 sm:px-8 py-4 sm:py-5 rounded-[2rem] sm:rounded-[2.25rem] text-center"
         style={{ background: KIDS.mintSoft, color: KIDS.magenta }}
       >
         {t("kidsEventBlurb")}
@@ -550,6 +550,13 @@ function LittleHumansPanel({ t }: { t: (key: string) => string }) {
         background={`linear-gradient(160deg, ${KIDS.peach} 0%, #f5d4b8 100%)`}
         dividerColor="rgba(47, 93, 74, 0.14)"
         details={details}
+      />
+
+      <WinterNotice
+        text={t("kidsEventWinter")}
+        background={KIDS.peachLight}
+        borderColor={KIDS.peachDeep}
+        color={KIDS.magenta}
       />
     </div>
   )
@@ -579,7 +586,7 @@ function LittleHumansYogaPanel({ t }: { t: (key: string) => string }) {
       />
 
       <p
-        className="w-full text-sm sm:text-base font-medium leading-relaxed px-5 sm:px-7 py-4 sm:py-5 rounded-2xl sm:rounded-3xl text-center"
+        className="w-full text-sm sm:text-base font-medium leading-relaxed px-6 sm:px-8 py-4 sm:py-5 rounded-[2rem] sm:rounded-[2.25rem] text-center"
         style={{ background: KIDS.peachLight, color: KIDS.teal }}
       >
         {t("kidsLittleHumansYogaBlurb")}
@@ -594,6 +601,35 @@ function LittleHumansYogaPanel({ t }: { t: (key: string) => string }) {
         dividerColor="rgba(33, 79, 82, 0.14)"
         details={details}
       />
+
+      <WinterNotice
+        text={t("kidsLittleHumansYogaWinter")}
+        background={KIDS.mintLight}
+        borderColor={KIDS.mint}
+        color={KIDS.teal}
+      />
+    </div>
+  )
+}
+
+function WinterNotice({
+  text,
+  background,
+  borderColor,
+  color,
+}: {
+  text: string
+  background: string
+  borderColor: string
+  color: string
+}) {
+  return (
+    <div
+      className="w-full flex items-start gap-3 rounded-[1.75rem] sm:rounded-[2rem] px-5 sm:px-6 py-4 text-left border"
+      style={{ background, borderColor, color }}
+    >
+      <Calendar className="w-5 h-5 mt-0.5 flex-shrink-0" strokeWidth={2} />
+      <p className="text-sm sm:text-[0.95rem] font-semibold leading-snug">{text}</p>
     </div>
   )
 }
@@ -601,7 +637,7 @@ function LittleHumansYogaPanel({ t }: { t: (key: string) => string }) {
 function StrollerNotice({ t }: { t: (key: string) => string }) {
   return (
     <div
-      className="w-full flex items-start gap-3 rounded-2xl px-5 py-4 text-left border"
+      className="w-full flex items-start gap-3 rounded-[1.75rem] sm:rounded-[2rem] px-5 sm:px-6 py-4 text-left border"
       style={{
         background: "#FDF0EA",
         borderColor: "#E8A89A",
@@ -638,7 +674,7 @@ function KidsYogaTeacherLink({ t }: { t: (key: string) => string }) {
       type="button"
       onClick={openBenjaminProfile}
       disabled={flipping}
-      className="w-full flex items-center gap-3.5 sm:gap-4 rounded-2xl sm:rounded-3xl px-4 sm:px-5 py-3.5 sm:py-4 text-left transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+      className="w-full flex items-center gap-3.5 sm:gap-4 rounded-[2rem] sm:rounded-[2.25rem] px-4 sm:px-5 py-3.5 sm:py-4 text-left transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
       style={{
         background: `linear-gradient(135deg, ${KIDS.cream} 0%, ${KIDS.mintLight} 100%)`,
         color: KIDS.leaf,
@@ -683,7 +719,7 @@ function KidsYogaPanel({ t }: { t: (key: string) => string }) {
       aria-labelledby="tab-kids-yoga"
       className="w-full flex flex-col items-center gap-3.5 sm:gap-4 kids-fade-up"
     >
-      <div className="w-full overflow-hidden rounded-2xl sm:rounded-3xl shadow-md">
+      <div className="w-full overflow-hidden rounded-[2rem] sm:rounded-[2.25rem] shadow-md">
         <div className="relative aspect-[21/10] sm:aspect-[12/5]">
           <img
             src="/images/kids-yoga-hero.jpg"
@@ -707,7 +743,7 @@ function KidsYogaPanel({ t }: { t: (key: string) => string }) {
       </div>
 
       <p
-        className="w-full text-sm sm:text-base font-medium leading-relaxed px-5 sm:px-7 py-4 sm:py-5 rounded-2xl sm:rounded-3xl text-center"
+        className="w-full text-sm sm:text-base font-medium leading-relaxed px-6 sm:px-8 py-4 sm:py-5 rounded-[2rem] sm:rounded-[2.25rem] text-center"
         style={{ background: KIDS.orangeSoft, color: KIDS.leaf }}
       >
         {t("kidsYogaBlurb")}
