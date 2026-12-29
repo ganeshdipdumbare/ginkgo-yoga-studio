@@ -873,9 +873,9 @@ const events: Event[] = [
         it: "14:30–17:30",
       },
       earlyBird: {
-        en: "€25–75 sliding scale",
-        de: "25–75 € Sliding Scale",
-        it: "25–75 € a scala mobile",
+        en: "€25–75",
+        de: "25–75 €",
+        it: "25–75 €",
       },
       regular: {
         en: "",
@@ -883,9 +883,9 @@ const events: Event[] = [
         it: "",
       },
       usc: {
-        en: "Urban Sports Club / Wellpass: check-in + €15–75 sliding scale",
-        de: "Urban Sports Club / Wellpass: Check-in + 15–75 € Sliding Scale",
-        it: "Urban Sports Club / Wellpass: check-in + 15–75 € a scala mobile",
+        en: "Urban Sports Club / Wellpass: check-in + €15–75",
+        de: "Urban Sports Club / Wellpass: Check-in + 15–75 €",
+        it: "Urban Sports Club / Wellpass: check-in + 15–75 €",
       },
       spots: {
         en: "Advance booking required.",
