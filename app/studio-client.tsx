@@ -873,19 +873,88 @@ const events: Event[] = [
         it: "14:30–17:30",
       },
       earlyBird: {
-        en: "€35 Early Bird until 3 January 2027",
-        de: "35 € Early Bird bis 3. Januar 2027",
-        it: "35 € Early Bird fino al 3 gennaio 2027",
+        en: "€25–75 sliding scale",
+        de: "25–75 € Sliding Scale",
+        it: "25–75 € a scala mobile",
       },
       regular: {
-        en: "€45 regular price from 4 January 2027",
-        de: "45 € regulärer Preis ab 4. Januar 2027",
-        it: "45 € prezzo intero dal 4 gennaio 2027",
+        en: "",
+        de: "",
+        it: "",
       },
       usc: {
-        en: "Urban Sports Club / Wellpass: check-in + €25",
-        de: "Urban Sports Club / Wellpass: Check-in + 25 €",
-        it: "Urban Sports Club / Wellpass: check-in + 25 €",
+        en: "Urban Sports Club / Wellpass: check-in + €15–75 sliding scale",
+        de: "Urban Sports Club / Wellpass: Check-in + 15–75 € Sliding Scale",
+        it: "Urban Sports Club / Wellpass: check-in + 15–75 € a scala mobile",
+      },
+      spots: {
+        en: "Advance booking required.",
+        de: "Voranmeldung erforderlich.",
+        it: "Prenotazione anticipata obbligatoria.",
+      },
+      location: {
+        en: "Ginkgo Yoga, Liebenwalder Straße 11, Berlin-Wedding",
+        de: "Ginkgo Yoga, Liebenwalder Straße 11, Berlin-Wedding",
+        it: "Ginkgo Yoga, Liebenwalder Straße 11, Berlin-Wedding",
+      },
+    },
+  },
+  {
+    id: "the-body-in-becoming-2027",
+    icon: Theater,
+    gradient: "from-[#D4B95C] to-[#B69724]",
+    featured: true,
+    email: "ginkgoyogaberlin@gmail.com",
+    translations: {
+      title: {
+        en: "The Body in Becoming",
+        de: "The Body in Becoming",
+        it: "The Body in Becoming",
+      },
+      subtitle: {
+        en: "An artistic enquiry into perception, movement, time, space and healing · with Nadia Tsulukidze",
+        de: "Eine künstlerische Untersuchung von Wahrnehmung, Bewegung, Zeit, Raum und Heilung · mit Nadia Tsulukidze",
+        it: "Un’indagine artistica su percezione, movimento, tempo, spazio e guarigione · con Nadia Tsulukidze",
+      },
+      shortDescription: {
+        en: "Under what conditions can an artistic practice become a healing practice?\n\nInspired by Antonin Artaud’s concept of the “body without organs”, this workshop explores the body as a living, temporary sculpture — an encounter between the body that has been, the body that is emerging, and the body that might become.",
+        de: "Unter welchen Bedingungen kann eine künstlerische Praxis zu einer heilenden Praxis werden?\n\nInspiriert von Antonin Artauds Konzept des „Körpers ohne Organe“ erkundet dieser Workshop den Körper als lebendige, temporäre Skulptur — eine Begegnung zwischen dem Körper, der gewesen ist, dem Körper, der entsteht, und dem Körper, der werden könnte.",
+        it: "A quali condizioni una pratica artistica può diventare una pratica di guarigione?\n\nIspirato al concetto di „corpo senza organi“ di Antonin Artaud, questo workshop esplora il corpo come scultura viva e temporanea — un incontro tra il corpo che è stato, il corpo che sta emergendo e il corpo che potrebbe divenire.",
+      },
+      description: {
+        en: "Under what conditions can an artistic practice become a healing practice?\nCan expanding our creative possibilities also expand our possibilities of being and becoming?\n\nInspired by Antonin Artaud’s concept of the “body without organs”, this workshop explores the body not as a fixed entity, but as a living, temporary sculpture — continuously emerging through sensation, movement, imagination and its relationship with time and space.\n\nA body carries its history through its habits, gestures, rhythms and learned possibilities. Yet it also carries an openness towards what has not yet happened.\n\nThe temporary sculpture is therefore both a spatial and a temporal composition, an encounter between:\n• The body that has been\n• The body that is emerging\n• The body that might become\n\nThrough dance, performance, improvisation, breath, sound and touch, we will investigate the reciprocal relationship between perception and movement.\n\nWhen does perception become movement, and when does movement become a means of perceiving differently?\n\nWhat remains when a movement stops?\nCan memory and imagination become choreographic forces transforming the self?",
+        de: "Unter welchen Bedingungen kann eine künstlerische Praxis zu einer heilenden Praxis werden?\nKann die Erweiterung unserer kreativen Möglichkeiten auch unsere Möglichkeiten des Seins und Werdens erweitern?\n\nInspiriert von Antonin Artauds Konzept des „Körpers ohne Organe“ erkundet dieser Workshop den Körper nicht als feste Einheit, sondern als lebendige, temporäre Skulptur — die fortwährend durch Empfindung, Bewegung, Imagination und ihre Beziehung zu Zeit und Raum entsteht.\n\nEin Körper trägt seine Geschichte in seinen Gewohnheiten, Gesten, Rhythmen und erlernten Möglichkeiten. Und doch trägt er auch eine Offenheit für das, was noch nicht geschehen ist.\n\nDie temporäre Skulptur ist daher sowohl eine räumliche als auch eine zeitliche Komposition, eine Begegnung zwischen:\n• Dem Körper, der gewesen ist\n• Dem Körper, der entsteht\n• Dem Körper, der werden könnte\n\nDurch Tanz, Performance, Improvisation, Atem, Klang und Berührung untersuchen wir das wechselseitige Verhältnis von Wahrnehmung und Bewegung.\n\nWann wird Wahrnehmung zu Bewegung, und wann wird Bewegung zu einem Mittel, anders wahrzunehmen?\n\nWas bleibt, wenn eine Bewegung aufhört?\nKönnen Erinnerung und Imagination zu choreografischen Kräften werden, die das Selbst verwandeln?",
+        it: "A quali condizioni una pratica artistica può diventare una pratica di guarigione?\nAmpliare le nostre possibilità creative può ampliare anche le nostre possibilità di essere e di divenire?\n\nIspirato al concetto di „corpo senza organi“ di Antonin Artaud, questo workshop esplora il corpo non come entità fissa, ma come scultura viva e temporanea — che emerge continuamente attraverso sensazione, movimento, immaginazione e la sua relazione con il tempo e lo spazio.\n\nUn corpo porta con sé la propria storia nelle abitudini, nei gesti, nei ritmi e nelle possibilità apprese. Eppure porta con sé anche un’apertura verso ciò che non è ancora accaduto.\n\nLa scultura temporanea è quindi sia una composizione spaziale sia temporale, un incontro tra:\n• Il corpo che è stato\n• Il corpo che sta emergendo\n• Il corpo che potrebbe divenire\n\nAttraverso danza, performance, improvvisazione, respiro, suono e tocco, indagheremo la relazione reciproca tra percezione e movimento.\n\nQuando la percezione diventa movimento, e quando il movimento diventa un modo di percepire diversamente?\n\nCosa resta quando un movimento si ferma?\nLa memoria e l’immaginazione possono diventare forze coreografiche che trasformano il sé?",
+      },
+      level: {
+        en: "Open to everyone — no dance or performance experience needed.",
+        de: "Offen für alle — keine Tanz- oder Performance-Erfahrung nötig.",
+        it: "Aperto a tuttə — non serve esperienza di danza o performance.",
+      },
+      date: {
+        en: "Saturday, 6 February 2027",
+        de: "Samstag, 6. Februar 2027",
+        it: "Sabato 6 febbraio 2027",
+      },
+      time: {
+        en: "16:00–18:00",
+        de: "16:00–18:00",
+        it: "16:00–18:00",
+      },
+      earlyBird: {
+        en: "Donation-based €15–75",
+        de: "Auf Spendenbasis 15–75 €",
+        it: "Su donazione 15–75 €",
+      },
+      regular: {
+        en: "",
+        de: "",
+        it: "",
+      },
+      usc: {
+        en: "",
+        de: "",
+        it: "",
       },
       spots: {
         en: "Advance booking required.",
@@ -1060,7 +1129,7 @@ const translations: Translations = {
   schedule: { en: "Schedule", de: "Terminplan", it: "Programma" },
   pricing: { en: "Prices", de: "Preise", it: "Prezzi" },
   team: { en: "Team", de: "Team", it: "Team" },
-  events: { en: "Events", de: "Veranstaltungen", it: "Eventi" },
+  events: { en: "Workshops", de: "Workshops", it: "Workshop" },
   contact: { en: "Contact", de: "Kontakt", it: "Contatti" },
 
   // Hero Section
@@ -1174,16 +1243,16 @@ const translations: Translations = {
     it: "* Sconto studente del 20% disponibile",
   },
 
-  // Events Section
+  // Workshops Section
   eventsTitle: {
-    en: "Upcoming Events",
-    de: "Kommende Veranstaltungen",
-    it: "Prossimi Eventi",
+    en: "Upcoming Workshops",
+    de: "Kommende Workshops",
+    it: "Prossimi Workshop",
   },
   eventsSubtitle: {
-    en: "Join us for special yoga experiences and community gatherings",
-    de: "Nimm an besonderen Yoga-Erlebnissen und Gemeinschaftstreffen teil",
-    it: "Unisciti a noi per esperienze yoga speciali e incontri della comunità",
+    en: "Join us for special yoga workshops and community gatherings",
+    de: "Nimm an besonderen Yoga-Workshops und Gemeinschaftstreffen teil",
+    it: "Unisciti a noi per workshop di yoga speciali e incontri della comunità",
   },
   eventReserve: {
     en: "Reserve your spot",
@@ -1196,14 +1265,14 @@ const translations: Translations = {
     it: "Prenota su Eversports",
   },
   eventsPastTitle: {
-    en: "Past events",
-    de: "Vergangene Veranstaltungen",
-    it: "Eventi passati",
+    en: "Past workshops",
+    de: "Vergangene Workshops",
+    it: "Workshop passati",
   },
   eventPastBadge: {
-    en: "Past event",
-    de: "Vergangene Veranstaltung",
-    it: "Evento passato",
+    en: "Past workshop",
+    de: "Vergangener Workshop",
+    it: "Workshop passato",
   },
   eventMore: {
     en: "More…",
@@ -3306,13 +3375,13 @@ function EventsModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void
         <div className="flex-1 overflow-y-auto p-4 sm:p-6">
           {upcomingEvents.length === 0 && pastEvents.length === 0 ? (
             <div className="text-center py-12">
-              <p className="text-stone-600 font-light text-lg">No upcoming events at the moment.</p>
+              <p className="text-stone-600 font-light text-lg">No upcoming workshops at the moment.</p>
             </div>
           ) : (
             <div className="max-w-4xl mx-auto space-y-6">
               {upcomingEvents.length === 0 && pastEvents.length > 0 && (
                 <p className="text-center text-stone-600 font-light text-lg pb-2">
-                  No upcoming events at the moment.
+                  No upcoming workshops at the moment.
                 </p>
               )}
               {upcomingEvents.map((event) => (
